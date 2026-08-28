@@ -1,0 +1,25 @@
+# Core numerical and data processing
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+
+# Machine learning
+scikit-learn==1.8.0
+
+# Deep learning
+torch==2.10.0
+
+# Geospatial / Sentinel-2 raster processing
+rasterio==1.5.0
+
+# Explainable AI
+shap==0.50.0
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Notebook environment
+ipython==9.14.0
+ipykernel==7.2.0
+notebook==7.5.3
